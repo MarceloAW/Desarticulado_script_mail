@@ -1,0 +1,6 @@
+2025-10-21 16:18:38,198 - INFO - 🚀 Iniciando proceso de envío...
+2025-10-21 16:18:38,572 - INFO - 🧾 Se creó archivo de prueba: leads.xlsx
+2025-10-21 16:18:38,596 - INFO - 📊 Correos a procesar: 1 (Modo prueba: True)
+2025-10-21 16:18:38,596 - INFO - [PRUEBA] 1/1 -> Para: test@example.com | Asunto: 💡 Transformación digital para Empresa Demo - Agenda tu demo
+2025-10-21 16:18:39,151 - INFO - ✅ Prueba completada. No se enviaron correos.
+2025-10-21 16:18:39,151 - INFO - 🏁 Proceso finalizado.
